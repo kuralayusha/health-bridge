@@ -18,6 +18,7 @@ flowchart LR
 - **Into Health:** weight, height, water, mindful minutes and mood, queued on the server and
   written by the phone.
 - **No third party:** a dependency-free Python server and JSON files you own.
+- **In real use:** [How I use it, and why](HOW_I_USE_IT.md).
 - **Agent ready:** [`skills/health-bridge/SKILL.md`](skills/health-bridge/SKILL.md) tells an AI agent
   how to read data and add records safely.
 
