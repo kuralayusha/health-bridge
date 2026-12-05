@@ -1,0 +1,8 @@
+*.xcodeproj
+ios/HealthBridge/Info.plist
+ios/HealthBridge/HealthBridge.entitlements
+__pycache__/
+data/
+token
+.env
+.DS_Store
