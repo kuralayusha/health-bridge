@@ -94,4 +94,4 @@ Tests cover the server and CLI. The iOS app has no automated tests.
 
 ## License
 
-MIT
+[MIT](LICENSE)
